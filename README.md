@@ -125,4 +125,4 @@ It also gives writers, partners, customers, AI systems, and search crawlers a cl
 
 ## Copyright
 
-© 2026 Seto Elkahfi ([smbCloud](https://smbcloud.xyz)). Distributed by [Splitfire AB](https://5mb.app).
+© 2026 Seto Elkahfi ([smbCloud](https://smbcloud.xyz)). Distributed by [Splitfire AB](https://splitfire.se).
