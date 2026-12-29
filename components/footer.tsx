@@ -53,7 +53,7 @@ export default function Footer() {
               Enterprise power at startup velocity
             </p>
             <p className="mt-2 text-xs text-slate-400 dark:text-slate-600">
-              Built by Splitfire AB in Stockholm, Sweden.
+              Distributed by Splitfire AB in Stockholm, Sweden.
             </p>
           </div>
 
@@ -109,7 +109,7 @@ export default function Footer() {
 
         <div className="mt-10 flex items-center justify-between border-t border-slate-200 dark:border-white/[0.06] pt-6">
           <p className="text-xs text-slate-400 dark:text-slate-600">
-            © {new Date().getFullYear()} Splitfire AB (smbCloud). All rights reserved.
+            © {new Date().getFullYear()} Seto Elkahfi (smbCloud). All rights reserved.
           </p>
           <p className="text-xs text-slate-400 dark:text-slate-600">
             support@smbcloud.xyz
